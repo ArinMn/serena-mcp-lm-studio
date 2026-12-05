@@ -2,7 +2,16 @@
 
 [← Back to README](../README.md)
 
-What a working setup looks like. There is no model output to show yet — Serena's startup is the verified part, and it shows up outside the chat: the tray icon and the dashboard it opens.
+**This page: what a working setup looks like. There is no model output to show yet — Serena's startup is the verified part, and it shows up outside the chat: the tray icon and the dashboard it opens.**
+
+---
+
+## At a glance
+
+| Item | Status |
+|---|---|
+| Startup (tray icon, dashboard, shutdown) | ✅ Verified live 2026-12-03 |
+| In-chat Serena tool call in LM Studio | ⚠️ Still unverified — see [Issue #1](https://github.com/ArinMn/serena-mcp-lm-studio/issues/1) |
 
 ---
 
@@ -54,6 +63,8 @@ Close LM Studio
 
 ## What you do NOT see
 
-- No PowerShell window to keep open. The rejected standalone streamable-HTTP setup on port 9121 needed one; this setup does not.
-- No browser window popping open on launch. `web_dashboard_open_on_launch` is `false` — the dashboard opens from the tray, when you click it.
-- No Serena tool call in chat — yet. The in-chat Serena tool-call test in LM Studio is still unverified. See [Issue #1](https://github.com/ArinMn/serena-mcp-lm-studio/issues/1). When that test runs, its real output goes here.
+| # | Absent — and why |
+|---|---|
+| 1 | **No PowerShell window to keep open.** The rejected standalone streamable-HTTP setup on port 9121 needed one; this setup does not. |
+| 2 | **No browser window popping open on launch.** `web_dashboard_open_on_launch` is `false` — the dashboard opens from the tray, when you click it. |
+| 3 | **No Serena tool call in chat — yet.** The in-chat Serena tool-call test in LM Studio is still unverified. See [Issue #1](https://github.com/ArinMn/serena-mcp-lm-studio/issues/1). When that test runs, its real output goes here. |
