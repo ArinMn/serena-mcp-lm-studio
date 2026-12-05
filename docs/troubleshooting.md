@@ -2,32 +2,36 @@
 
 [← Back to README](../README.md)
 
-Every common failure and its exact fix.
+**This page: every common failure and its exact fix.**
 
 ---
 
 ## Setup summary
 
-- MCP entry in LM Studio's `mcp.json`: full path `C:/Users/Arin-Mn/.local/bin/uvx.exe`, args `--from git+https://github.com/oraios/serena serena start-mcp-server --context claude-code`.
-- Dashboard config in `C:\Users\Arin-Mn\.serena\serena_config.yml`: `web_dashboard: true`, `web_dashboard_open_on_launch: false`, `web_dashboard_interface: tray_manager`.
-- Fully quit and relaunch LM Studio after any change (close the window **and** right-click the tray icon → Quit).
+| Piece | Value |
+|---|---|
+| MCP entry in LM Studio's `mcp.json` | Full path `C:/Users/Arin-Mn/.local/bin/uvx.exe`, args `--from git+https://github.com/oraios/serena serena start-mcp-server --context claude-code` |
+| Dashboard config in `C:\Users\Arin-Mn\.serena\serena_config.yml` | `web_dashboard: true`, `web_dashboard_open_on_launch: false`, `web_dashboard_interface: tray_manager` |
+| After any change | Fully quit and relaunch LM Studio (close the window **and** right-click the tray icon → Quit) |
 
 ---
 
-## Serena does not start with LM Studio
+### Serena does not start with LM Studio
 
 **Symptom:** No Serena tray icon after relaunching LM Studio.
 
 **Check, in order:**
 
-1. **Is the `uvx.exe` path right?** LM Studio could not find bare `uvx` in its PATH. The `command` in `mcp.json` must be the full path, for example `C:/Users/Arin-Mn/.local/bin/uvx.exe`, with your own Windows username. Confirm `uvx.exe` actually exists at that path.
-2. **Are the slashes forward?** Backslashes in JSON break the path. Use `C:/...`, not `C:\...`.
-3. **Did you fully quit LM Studio?** Closing the window is not enough — LM Studio keeps running in the tray. Right-click the tray icon → Quit, then start LM Studio again.
-4. **Is the JSON valid?** A missing comma or bracket in `mcp.json` breaks every server in it. Check the entry against [docs/install.md](install.md).
+| # | Check | Fix |
+|---|---|---|
+| 1 | **Is the `uvx.exe` path right?** | LM Studio could not find bare `uvx` in its PATH. The `command` in `mcp.json` must be the full path, for example `C:/Users/Arin-Mn/.local/bin/uvx.exe`, with your own Windows username. Confirm `uvx.exe` actually exists at that path. |
+| 2 | **Are the slashes forward?** | Backslashes in JSON break the path. Use `C:/...`, not `C:\...`. |
+| 3 | **Did you fully quit LM Studio?** | Closing the window is not enough — LM Studio keeps running in the tray. Right-click the tray icon → Quit, then start LM Studio again. |
+| 4 | **Is the JSON valid?** | A missing comma or bracket in `mcp.json` breaks every server in it. Check the entry against [docs/install.md](install.md). |
 
 ---
 
-## No tray icon, no dashboard
+### No tray icon, no dashboard
 
 **Symptom:** Serena starts, but there is no tray icon and no way to open the dashboard.
 
@@ -43,7 +47,7 @@ Then fully quit and relaunch LM Studio. This was root cause #2 — see [docs/fix
 
 ---
 
-## A browser window pops open on launch
+### A browser window pops open on launch
 
 **Symptom:** A browser window opens every time LM Studio starts.
 
@@ -51,7 +55,7 @@ Then fully quit and relaunch LM Studio. This was root cause #2 — see [docs/fix
 
 ---
 
-## Serena keeps running after LM Studio closes
+### Serena keeps running after LM Studio closes
 
 **Symptom:** The Serena tray icon is still there after LM Studio is closed.
 
@@ -59,7 +63,7 @@ Then fully quit and relaunch LM Studio. This was root cause #2 — see [docs/fix
 
 ---
 
-## Serena is not in Bionic
+### Serena is not in Bionic
 
 **Symptom:** Serena does not appear in Bionic.
 
@@ -67,7 +71,7 @@ Then fully quit and relaunch LM Studio. This was root cause #2 — see [docs/fix
 
 ---
 
-## The model does not call Serena tools
+### The model does not call Serena tools
 
 **Symptom:** You ask the model for coding work and it never calls a Serena tool.
 
