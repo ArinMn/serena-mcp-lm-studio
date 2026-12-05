@@ -1,0 +1,5 @@
+# Serena dashboard config — the exact settings verified 2026-12-03.
+# Copy to C:\Users\<you>\.serena\serena_config.yml
+web_dashboard: true
+web_dashboard_open_on_launch: false
+web_dashboard_interface: tray_manager
