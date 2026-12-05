@@ -2,7 +2,16 @@
 
 [← Back to README](../README.md)
 
-Live verified behavior on the reference PC (Windows 11, LM Studio), verified 2026-12-03 and confirmed by Arin 2026-12-03 21:48 PST.
+**This page: live verified behavior on the reference PC (Windows 11, LM Studio), verified 2026-12-03 and confirmed by Arin 2026-12-03 21:48 PST — and what is still unverified.**
+
+---
+
+## At a glance
+
+| Item | Status |
+|---|---|
+| Startup, tray, dashboard, shutdown | ✅ Verified |
+| In-chat Serena tool call | ❌ Not yet tested — [Issue #1](https://github.com/ArinMn/serena-mcp-lm-studio/issues/1) |
 
 ---
 
